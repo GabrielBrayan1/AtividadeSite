@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0; padding: 0;
+        }
+        .btnnav{
+            border-radius: 5px;
+            margin-left: 10px;
+            height: 30px;
+            width: 130px;
+            color: rgb(174,66,27);
+        }
+        .btnnav:hover{
+            background-color: blue;
+            color: aliceblue;
+        }
+
+        .btnfooter{
+            margin-left: 10px;
+            height: 50px;
+            width: 150px;
+            background-color: rgba(40, 24, 111, 0.092);
+            color: white;
+            border: 0px solid red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            gap: 10px;
+        }
+        .btnfooter:hover{
+            background-color: white;
+            color: chocolate;
+        }
+        a{
+            text-decoration: none;
+        }
+
+        .card{
+            border: 1px solid blue;
+            color: white;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* o @media serve para alterar as propriedades das tags com base no tamanho do dispositivo
+        para garantir a responsividade do site, temos que verificar como fica a estilização 
+        em varios tamanhos de telas diferentes, pode ser que no computador fique ok, porem quando acessado
+        pelo o site o quebre. Nesse caso será necessário aplicar ajustes no tamanho da tela com
+        o @media()
+
+        * Usamos o !important para forçar a estilização em uma tag, como a tag pode ter id e varias classes
+        o html e css precisam saber qual estilo aplicar, forçamos isso usando o !important no final do atributo 
+
+        */
+        @media(max-width:750px){
+            button{
+                width: 50px!important;
+                height: 30px!important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--
+    Semantica: é a parte linguistica que estuda o significado e sentido das palavras!
+    A partir da versão 5 do HTML, surgiram as tags semânticas que descrevem o significado
+    das parte do seu site para o navegador e outros desenvolvedores entenderem!
+    -->
+    <!--Tags Semânticas para a construção do site-->
+
+    <header  style="background-color: rgb(22, 4, 4); height: 10vh;display: flex; align-items: center; justify-content: center;"> <!--Cabeçalho da pagina-->
+        <nav style="height: 10vh;display: flex; align-items: center;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvO5z7gsABE-Mp8JC9G71AG1l5xOUlRO_xyCKmF1n8KA&s=10"  height="30px" width="50px"; alt="">
+            <a href="./Index.html"><button class="btnnav">Início</button></a>
+            <a href="./sobre.html"><button class="btnnav">Sobre Nós</button></a>
+            <a href="./trabalhe.html"><button class="btnnav">Trabalhe conosco</button></a>
+        </nav>
+    </header>
+    <main style="background-color: rgb(42,40,40); height: 70vh;">  <!--Conteudo principal, é onde irão ficar as informações do site em si -->
+        <section style="background-color: rgb(10,41,100); flex-direction: column; height: 40%; display: flex; justify-content: center; align-items: center;"> <!-- Section, é uma sessão da pagina aoende voce pode colocar um conteudo
+            Voce pode separar seu site em varias sessões-->
+            <h1 style="color: white;">TESLA - AUTOBOT OU DECPITCON?</h1>
+            <hr>
+            <br>
+            <p style="color: white;">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                Omnis voluptate culpa sunt inventore voluptas, illum et corporis corrupti
+                 provident delectus, nobis, officiis aliquid possimus totam laborum
+                  doloremque illo voluptatum dolores?
+            </p>
+        </section>
+        <section  style="background-color: rgb(118,118,120);height: 60%; display: flex;">
+            <div style="width: 50%; height: 100%; background-color: rgb(70,71,71);">
+
+                <div class="card">
+                    <h4>Autobot</h4>
+                    <img src="https://www.pngarts.com/files/3/Transformers-Autobots-PNG-Free-Download.png" alt="" height="60%" width="100px">
+                    <p>$: 999999,99</p>
+                </div>
+            </div>
+            <div style="width: 50%; height: 100%; background-color: rgb(130,128,127); border: 1px solid red;">
+                <div class="card">
+                    <h4>DECEPTCON?</h4>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWYs8wVE1uxsgmaqx2qDouYXO-Hqw2OqcfF_y-qzMRXg&s=10"
+                     alt="" height="60%" width="100px">
+                    <p>$: *************</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer style="background-color: rgb(85,84,84);height: 20vh; display: flex; align-items: center; justify-content: center;"> <!-- Footer, é o rodapé da página -->
+        <nav style="display: flex; justify-content: center; align-items: center;">
+            <a href="https://www.instagram.com/matheus_mondini/"><button class="btnfooter"> <img width="48" height="48" src="https://img.icons8.com/3d-fluency/94/instagram-logo.png" alt="instagram-logo"/>Instagram </button></a>
+            <a href=""><button class="btnfooter"> <img width="48" height="48" src="https://img.icons8.com/color/96/tiktok--v1.png" alt="tiktok--v1"/>TikTok </button></a>
+            <a href=""><button class="btnfooter"> <img width="48" height="48" src="https://img.icons8.com/3d-fluency/94/x.png" alt="x"/>X </button></a>
+        </nav>
+    </footer>
+    
+
+</body>
+</html>
